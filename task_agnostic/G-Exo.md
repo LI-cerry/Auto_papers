@@ -21,4 +21,4 @@
 | MyoAssist 原始人体策略：`model_119832576.zip`      | **在 `D:\Myoassist` 的 Git 历史中找到，哈希完全匹配**，尚未恢复 | 有可用的人体适配起点                      |
 | G-Exo 特化人体策略：`adapted_human_final.zip`      | **缺失**                                       | 无法直接使用作者配套资产运行原实验               |
 | G-Exo 外骨骼 PPO：`best_model.zip`              | **缺失**                                       | 无法直接加载原 PPO 评估或续训；可以重新训练外骨骼 PPO |
-| 外骨骼策略：`RL/deploy/models/actor.onnx`         | **存在，配置记录的来源哈希与最终 PPO 评估记录一致**               | 有推理导出，但不能替代 SB3 训练 checkpoint   |
+| 外骨骼策略：`bbbRL/deploy/models/actor.onnx`      | **存在，配置记录的来源哈希与最终 PPO 评估记录一致**               | 有推理导出，但不能替代 SB3 训练 checkpoint   |
