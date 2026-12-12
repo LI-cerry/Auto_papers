@@ -37,4 +37,3 @@
 - **第 3 步可以重新适配人体，但不保证固定训练步数就能成功。** 当前可用入口支持 `--model-variant urdf_dynamic --joint-physics`；应先通过稳定性评估，再开展外骨骼 PPO。
 - **第 4 步不是重训 TCN。** 它重新计算传感器映射、输出校正和特征统计，TCN 网络权重保持冻结。
 - **更换人体策略后，不能直接沿用作者的标定和基线。** 程序会严格检查人体权重、物理模型、TCN 的哈希是否匹配，见 [训练协议校验 (line 192)](/D:/DATA01/task_agnostic/G-Exo-main/G-Exo-main/RL/runners/myoassist_training.py:192)。
-![](../file-20261212154849531.png)
