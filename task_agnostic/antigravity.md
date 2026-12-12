@@ -181,7 +181,3 @@ python -m RL.runners.ppo_smoke
 
 ---
 
-如果你希望我继续往下推进，请告诉我你的选择：
-
-1. 你电脑上是否有旧版 `third_party/myoassist`（或希望我把当前仓库直接适配到本机 `D:\Myoassist` 1.1.0，使 `RL/env/myoassist/tests` 和训练入口在 `RL01` 下直接跑通）？
-2. 或者先让我帮你验证 `RL/deploy/models/` 下现成 `tcn.onnx` + `actor.onnx` 的 Python 推理对齐测试？
