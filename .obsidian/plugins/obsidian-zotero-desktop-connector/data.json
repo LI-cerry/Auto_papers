@@ -7,11 +7,12 @@
   "citeFormats": [],
   "exportFormats": [
     {
-      "name": "Import #1",
-      "outputPathTemplate": "01_Papers/{{citekey}}.md",
-      "imageOutputPathTemplate": "07_Attachments/{{citekey}}/",
+      "name": "Import 01",
+      "outputPathTemplate": "Research Vault/01_Papers/{{citekey}}.md",
+      "imageOutputPathTemplate": "Research Vault/07_Attachments/{{citekey}}/",
       "imageBaseNameTemplate": "image",
-      "cslStyle": "IEEE"
+      "cslStyle": "IEEE",
+      "templatePath": "Research Vault/06_Templates/Literature Note.md"
     }
   ],
   "citeSuggestTemplate": "[[{{citekey}}]]",
