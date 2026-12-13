@@ -8,9 +8,10 @@
   "exportFormats": [
     {
       "name": "Import #1",
-      "outputPathTemplate": "{{citekey}}.md",
-      "imageOutputPathTemplate": "{{citekey}}/",
-      "imageBaseNameTemplate": "image"
+      "outputPathTemplate": "01_Papers/{{citekey}}.md",
+      "imageOutputPathTemplate": "07_Attachments/{{citekey}}/",
+      "imageBaseNameTemplate": "image",
+      "cslStyle": "IEEE"
     }
   ],
   "citeSuggestTemplate": "[[{{citekey}}]]",
