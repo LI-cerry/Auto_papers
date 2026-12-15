@@ -11,7 +11,7 @@
       "outputPathTemplate": "Research Vault/01_Papers/{{citekey}}.md",
       "imageOutputPathTemplate": "Research Vault/07_Attachments/{{citekey}}/",
       "imageBaseNameTemplate": "image",
-      "cslStyle": "IEEE",
+      "cslStyle": "ieee",
       "templatePath": "Research Vault/06_Templates/Literature Note.md"
     }
   ],
